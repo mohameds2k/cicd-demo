@@ -7,6 +7,7 @@ function App() {
     <>
       <MyName />
       <ProductPage />
+      <h1>Demo - 1st change</h1>
     </>
   )
 }
